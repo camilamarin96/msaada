@@ -4,7 +4,7 @@
   "boards": {
     "About.dc.html": {
       "expand": "fill",
-      "h": 4300,
+      "h": 4450,
       "is_interactive": true,
       "title": "2 · About us (incl. impact)",
       "w": 1440,
@@ -75,7 +75,7 @@
     },
     "Sessions.dc.html": {
       "expand": "fill",
-      "h": 3300,
+      "h": 3450,
       "is_interactive": true,
       "title": "3 · Sessions",
       "w": 1440,
